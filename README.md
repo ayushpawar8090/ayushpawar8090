@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Ayush 👋
 
-<!--
-**ayushpawar8090/ayushpawar8090** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Diploma Student | 🔐 Cybersecurity & Penetration Testing Enthusiast  
+🎯 Goal: OSCP → International VAPT / Red Team Role
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧭 Current Focus
+- Web Exploitation (LFI, SQLi, File Upload RCE, IDOR)
+- Active Directory Attacks (Kerberos, AS-REP Roasting, DCSync, Pass-the-Hash)
+- Linux Privilege Escalation (GTFOBins, SUID, Sudo misconfigurations)
+- Python scripting for security automation
+
+---
+
+### 🛡️ TryHackMe Progress
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-ayushpawar8090-red?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/p/ayushpawar8090)
+
+*Completed Labs:*
+- *Guided Pentest: Web (RecruitX):* IDOR → Weak Password Reset → Admin Takeover → Client-side Upload Bypass → Web Shell RCE (www-data)
+- *Attacktive Directory:* Kerberos User Enum → AS-REP Roasting → SMB → DCSync → Pass-the-Hash (evil-winrm)
+- *Tomghost:* Ghostcat (CVE-2020-1938) → PGP Key Cracking (gpg2john) → sudo zip GTFOBins Privesc
+- *Simple CTF:* FTP → SSH → sudo vim GTFOBins Privesc
+- *Basic Pentesting, Pickle Rick, Blue, RootMe, Kenobi, DVWA, File Inclusion*
+
+---
+
+### 🔗 Connect With Me
+- 💼 *LinkedIn:* [linkedin.com/in/ayushpawar8090](https://www.linkedin.com/in/ayushpawar8090/) (update if your URL differs)
+- 🧪 *TryHackMe:* [tryhackme.com/p/ayushpawar8090](https://tryhackme.com/p/ayushpawar8090)
+
+---
+
+> 📌 Detailed writeups and progress posts are shared on my LinkedIn.
