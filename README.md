@@ -26,7 +26,7 @@
 ---
 
 ### 🔗 Connect With Me
-- 💼 *LinkedIn:* [linkedin.com/in/ayushpawar8090](https://www.linkedin.com/in/ayushpawar8090/) 
+- 💼 *LinkedIn:* (https://www.linkedin.com/in/ayush-pawar-310000433/)
 - 🧪 *TryHackMe:* [tryhackme.com/p/ayushpawar8090](https://tryhackme.com/p/ayushpawar8090)
 
 ---
